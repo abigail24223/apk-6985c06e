@@ -1,0 +1,20 @@
+{
+    "app_name": "\u6253\u55b7\u568f\u7684\u55b7\u706b\u9f99",
+    "package_name": "com.dragon.sneeze",
+    "version": "1.0.0",
+    "version_code": 100,
+    "website_url": "https:\/\/www.njazc.cn\/A%20sneezing%20dragon\/",
+    "orientation": "both",
+    "fullscreen": true,
+    "enable_splash": true,
+    "splash_color": "#6366f1",
+    "splash_duration": 2,
+    "offline_mode": false,
+    "back_button": true,
+    "file_downloads": true,
+    "description": "Discover the fascinating world of a sneezing dragon at https:\/\/www.njazc.cn\/A%20sneezing%20dragon\/, now available in the palm of your hand with \u6253\u55b7\u568f\u7684\u55b7\u706b\u9f99. This unique app brings an entertaining experience, combining fun and excitement for users of all ages.",
+    "build_id": "6985c06eb96e0_1770373230",
+    "app_icon_path": "\/var\/www\/html\/uploads\/app_icon_6985c06eb96e0_1770373230.png",
+    "splash_icon_path": "\/var\/www\/html\/uploads\/splash_icon_6985c06eb96e0_1770373230.png",
+    "created_at": "2026-02-06 10:20:31"
+}
